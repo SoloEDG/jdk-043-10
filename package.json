@@ -7,6 +7,7 @@
     "dev": "vite --host 0.0.0.0",
     "typecheck": "tsc --noEmit",
     "build": "tsc -b && vite build",
+    "verify": "node --loader ./scripts/ts-extension-loader.mjs scripts/verify-mapping.ts && node --loader ./scripts/ts-extension-loader.mjs scripts/verify-registration.ts",
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
